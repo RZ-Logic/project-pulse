@@ -1,0 +1,36 @@
+[
+  {
+    "id": "33c612cc-b82e-42b9-856d-be03b728ef74",
+    "created_at": "2026-05-19T17:57:07.881264+00:00",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 1538,
+    "output_tokens": 324,
+    "token_cost": 0.009474,
+    "input_hash": "40fbdd26cff329d292f47ec3807367116492ed5baa3fd599df2b380fd1153643",
+    "project_count": 12,
+    "output": "## Weekly Project Digest\n\n**Portfolio Health**\nOf 12 active projects, 2 are done, 4 are in progress and on track, 3 are blocked, and 3 are not yet started — the portfolio is carrying meaningful risk with one in four active projects stalled.\n\n---\n\n**Top 2 Risks**\n\n1. **Vendor Contract Renewals** is blocked on legal review with a due date of May 30 — just days away. Without immediate escalation to unblock the legal dependency, this project will miss its deadline this week.\n2. **Quarterly Compliance Report** is in progress but has two control tests still outstanding, with a due date of May 31. Given the regulatory nature of compliance reporting, slipping past month-end would carry consequences beyond the project itself.\n\n---\n\n**Top 2 Wins**\n\n1. **Support Tier Restructure** shipped on schedule — a clean delivery worth recognizing, especially given the cross-functional coordination these restructures typically demand.\n2. **Customer Survey Q2** closed with 412 responses and an NPS of 47 — strong signal volume and a healthy score that the broader team should be aware of.\n\n---\n\n**Open Question**\n\n**Internal Wiki Migration** and **Product Pricing Update** have both been blocked for at least a week with no apparent movement — should we set a hard escalation deadline for each blocker, or consider descoping to keep overall portfolio momentum healthy?",
+    "validation_status": "Warn",
+    "failed_checks": [
+      "project_name_coverage"
+    ],
+    "validation_detail": {
+      "coverage": {
+        "named": 4,
+        "ratio": 0.5,
+        "total": 8,
+        "missed": [
+          "Annual Insurance Renewal",
+          "Sales Pipeline Reporting",
+          "Customer Onboarding v2",
+          "Q3 Marketing Site Refresh"
+        ]
+      },
+      "word_count": 219,
+      "has_question": true,
+      "blocked_claim": {
+        "actual": 3,
+        "claimed": 3
+      }
+    }
+  }
+]

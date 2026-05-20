@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="420" fill="#0f172a"/>
+  <rect width="1600" height="420" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Subtle radial glow on the left -->
+  <ellipse cx="450" cy="210" rx="500" ry="200" fill="#0ea5a4" opacity="0.04"/>
+
+  <!-- LEFT SIDE: Title and tagline -->
+  <g>
+    <!-- Title -->
+    <text x="100" y="175" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="84" font-weight="700" fill="#f8fafc" letter-spacing="-2">Project Pulse</text>
+
+    <!-- Subtitle line 1 -->
+    <text x="102" y="225" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">An AI weekly digest bounded by deterministic validators</text>
+    <!-- Subtitle line 2 -->
+    <text x="102" y="256" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">and an append-only audit ledger.</text>
+
+    <!-- Teal accent bar -->
+    <rect x="102" y="290" width="64" height="3" fill="#0ea5a4"/>
+
+    <!-- Stack tagline -->
+    <text x="102" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#64748b" letter-spacing="0.5">NOTION  ·  SUPABASE  ·  LOVABLE  ·  CLAUDE SONNET 4.6</text>
+  </g>
+
+  <!-- RIGHT SIDE: Faux digest card showing the architectural moneyshot -->
+  <g transform="translate(1050, 100)">
+    <!-- Card background with subtle shadow -->
+    <rect x="0" y="0" width="450" height="240" rx="12" fill="url(#cardShadow)" stroke="#334155" stroke-width="1"/>
+
+    <!-- Warn badge (amber pill) -->
+    <rect x="24" y="28" width="80" height="32" rx="16" fill="#451a03" stroke="#92400e" stroke-width="1"/>
+    <text x="64" y="49" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#fbbf24" text-anchor="middle">Warn</text>
+
+    <!-- "Validation" label -->
+    <text x="120" y="49" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Validation</text>
+
+    <!-- Failed check line (monospace) -->
+    <text x="24" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">Failed checks: project_name_coverage</text>
+
+    <!-- Faux digest text lines (rounded rects representing prose) -->
+    <rect x="24" y="116" width="402" height="3" rx="1.5" fill="#334155"/>
+    <rect x="24" y="130" width="386" height="3" rx="1.5" fill="#334155"/>
+    <rect x="24" y="144" width="402" height="3" rx="1.5" fill="#334155"/>
+    <rect x="24" y="158" width="340" height="3" rx="1.5" fill="#334155"/>
+    <rect x="24" y="178" width="402" height="3" rx="1.5" fill="#334155"/>
+    <rect x="24" y="192" width="360" height="3" rx="1.5" fill="#334155"/>
+
+    <!-- Footer: ledger metadata -->
+    <line x1="24" y1="216" x2="426" y2="216" stroke="#1e293b" stroke-width="1"/>
+    <text x="24" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#475569" dominant-baseline="hanging">Logged to ledger · claude-sonnet-4-6 · $0.0097</text>
+  </g>
+
+  <!-- Small connecting line hinting at the architecture -->
+  <path d="M 720 210 Q 880 210 1040 210" stroke="#0ea5a4" stroke-width="1.5" fill="none" stroke-dasharray="4 6" opacity="0.4"/>
+  <circle cx="1040" cy="210" r="3" fill="#0ea5a4" opacity="0.6"/>
+</svg>
